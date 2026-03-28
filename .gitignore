@@ -1,11 +1,8 @@
-# Archivos temporales de Nano/Vim/Linux
 *.swp
 *~
 *.tmp
 
-# Configuraciones locales de VS Code
 .vscode/
 
-# Archivos ocultos de otros sistemas (buenas prácticas)
 .DS_Store
 Thumbs.db
